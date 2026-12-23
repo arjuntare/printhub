@@ -1,6 +1,6 @@
 # printhub — FORM / FIGURE 3D Print Hub
 
-Single-file storefront and custom figurine configurator (`3d printhub.html`) with a
+Single-file storefront and custom figurine configurator (`index.html`) with a
 small local proxy server (`server.js`) that turns one uploaded image into a
 printable 3D model via Tencent TokenHub Hy3D 3.6 Flash.
 
@@ -45,7 +45,14 @@ disk serves the page, but the proxy calls (`/api/generate`, `/api/status`,
 
 | File | Purpose |
 | --- | --- |
-| `3d printhub.html` | The whole page: storefront, configurator, and STL/3MF viewer. |
+| `index.html` | The whole page: storefront, configurator, and STL/3MF viewer. |
+
+## GitHub Pages
+
+The repo is published via GitHub Pages from `main` at <https://arjuntare.github.io/printhub/>.
+Pages is static hosting, so browsing and the STL/3MF viewer work online, but
+**Generate 3D model** needs the Node proxy (`npm start`) because the TokenHub
+key must stay server-side in `.env`.
 | `server.js` | Local proxy: serves the page and calls TokenHub so the key never reaches the browser. |
 | `package.json` | `npm start` runs `node server.js`. |
 | `.env.example` | Template for your local `.env` (git-ignored). |

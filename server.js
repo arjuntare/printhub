@@ -21,7 +21,7 @@ const MODEL = ENV.TOKENHUB_MODEL || 'hy-3d-3.6-flash';
 const FACE_COUNT = Number(ENV.FACE_COUNT || 300000);
 const PORT = Number(ENV.PORT || 8787);
 const HOST = ENV.HOST || '127.0.0.1';
-const HTML_FILE = join(DIR, '3d printhub.html');
+const HTML_FILE = join(DIR, 'index.html');
 const BASES = [...new Set([
   ENV.TOKENHUB_BASE || '',
   'https://tokenhub-intl.tencentcloudmaas.com',
