@@ -1,0 +1,19 @@
+# Secrets — never commit keys
+.env
+.env.*
+!.env.example
+SecretKey.csv
+
+# Dependencies and backups
+node_modules/
+*.bak-*
+
+# Local artifacts: generated models, test media, archives
+*.stl
+*.3mf
+*.zip
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.mp4

@@ -1,0 +1,7 @@
+{
+  "name": "3d-printhub",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=18" },
+  "scripts": { "start": "node server.js" }
+}
